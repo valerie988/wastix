@@ -7,14 +7,9 @@ import image from "../../image";
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 
-type UserProps = {
-  id: number;
-  username: string;
-  password: string;
-};
 
 const Login: React.FC = () => {
-  const [users, setUsers] = useState<UserProps[]>([]);
+
   const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
   const [pwdError, setPwdError] = useState("");
